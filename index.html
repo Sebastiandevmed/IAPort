@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind dark mode config
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {} }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-gray-900 dark:bg-gray-900 dark:text-white transition-colors duration-300">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center p-4 max-w-6xl mx-auto">
+    <h1 id="title" class="text-xl font-bold">My Portfolio</h1>
+    <div class="flex gap-2">
+      <button id="lang-toggle" class="p-2 rounded bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition">
+        🌐 EN
+      </button>
+      <button id="theme-toggle" class="p-2 rounded bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition">
+        🌙
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="text-center py-20">
+    <h2 id="hero-title" class="text-4xl font-bold mb-4">Hi, I'm <span class="text-blue-500">Sebastián Escobar</span></h2>
+    <p id="hero-subtitle" class="text-lg text-gray-600 dark:text-gray-300 mb-6">Software Engineer | Web Developer</p>
+    <a id="hero-btn" href="#contact" class="px-6 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition">Contact Me</a>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+    <img src="Images/mainphoto.png" alt="Profile Photo" class="rounded-xl shadow-lg">
+    <div>
+      <h3 id="about-title" class="text-2xl font-bold mb-4">About Me</h3>
+      <p id="about-text1" class="text-gray-600 dark:text-gray-300 mb-4">
+        I am a passionate developer creating attractive, efficient, and responsive web experiences.
+        I specialize in HTML, CSS, JavaScript, and modern frameworks.
+      </p>
+      <p id="about-text2" class="text-gray-600 dark:text-gray-300">
+        Currently, I am seeking freelance projects to help businesses grow with tailored digital solutions.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-gray-100 dark:bg-gray-800 py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 id="skills-title" class="text-2xl font-bold text-center mb-10">Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="p-4 bg-white dark:bg-gray-700 rounded shadow">HTML</div>
+        <div class="p-4 bg-white dark:bg-gray-700 rounded shadow">CSS</div>
+        <div class="p-4 bg-white dark:bg-gray-700 rounded shadow">JavaScript</div>
+        <div class="p-4 bg-white dark:bg-gray-700 rounded shadow">Tailwind CSS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 py-16">
+    <h3 id="projects-title" class="text-2xl font-bold text-center mb-10">Projects</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white dark:bg-gray-700 rounded shadow overflow-hidden">
+        <img src="https://source.unsplash.com/600x400/?website,design" alt="Project 1">
+        <div class="p-4">
+          <h4 class="font-bold mb-2">Project 1</h4>
+          <p id="proj1-desc" class="text-gray-600 dark:text-gray-300 mb-4">Short description of the project.</p>
+          <a id="proj1-link" href="#" class="text-blue-500 hover:underline">See more</a>
+        </div>
+      </div>
+      <div class="bg-white dark:bg-gray-700 rounded shadow overflow-hidden">
+        <img src="https://source.unsplash.com/600x400/?app,design" alt="Project 2">
+        <div class="p-4">
+          <h4 class="font-bold mb-2">Project 2</h4>
+          <p id="proj2-desc" class="text-gray-600 dark:text-gray-300 mb-4">Short description of the project.</p>
+          <a id="proj2-link" href="#" class="text-blue-500 hover:underline">See more</a>
+        </div>
+      </div>
+      <div class="bg-white dark:bg-gray-700 rounded shadow overflow-hidden">
+        <img src="https://source.unsplash.com/600x400/?dashboard,ui" alt="Project 3">
+        <div class="p-4">
+          <h4 class="font-bold mb-2">Project 3</h4>
+          <p id="proj3-desc" class="text-gray-600 dark:text-gray-300 mb-4">Short description of the project.</p>
+          <a id="proj3-link" href="#" class="text-blue-500 hover:underline">See more</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gray-100 dark:bg-gray-800 py-16">
+    <div class="max-w-4xl mx-auto px-4">
+      <h3 id="contact-title" class="text-2xl font-bold text-center mb-10">Contact</h3>
+      <form class="grid gap-6 bg-white dark:bg-gray-700 p-8 rounded shadow">
+        <input id="contact-name" type="text" placeholder="Your Name" class="p-3 rounded border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800">
+        <input id="contact-email" type="email" placeholder="Your Email" class="p-3 rounded border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800">
+        <textarea id="contact-message" placeholder="Your Message" class="p-3 rounded border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800"></textarea>
+        <button id="contact-btn" type="submit" class="px-6 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-6 bg-gray-200 dark:bg-gray-800">
+    <p id="footer-text">© 2025 Sebastián Escobar. All rights reserved.</p>
+  </footer>
+
+  <!-- Script for theme & language -->
+  <script>
+    const htmlEl = document.documentElement;
+    const themeBtn = document.getElementById('theme-toggle');
+    const langBtn = document.getElementById('lang-toggle');
+
+    // Dark Mode: Load saved preference
+    if (localStorage.theme === 'dark' || 
+       (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      htmlEl.classList.add('dark');
+    }
+
+    themeBtn.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      localStorage.theme = htmlEl.classList.contains('dark') ? 'dark' : 'light';
+    });
+
+    // Language Texts
+    const texts = {
+      en: {
+        title: "My Portfolio",
+        heroTitle: "Hi, I'm <span class='text-blue-500'>Sebastián Escobar</span>",
+        heroSubtitle: "Software Engineer | Web Developer",
+        heroBtn: "Contact Me",
+        aboutTitle: "About Me",
+        aboutText1: "I am a passionate developer creating attractive, efficient, and responsive web experiences. I specialize in HTML, CSS, JavaScript, and modern frameworks.",
+        aboutText2: "Currently, I am seeking freelance projects to help businesses grow with tailored digital solutions.",
+        skillsTitle: "Skills",
+        projectsTitle: "Projects",
+        proj1Desc: "Short description of the project.",
+        proj1Link: "See more",
+        proj2Desc: "Short description of the project.",
+        proj2Link: "See more",
+        proj3Desc: "Short description of the project.",
+        proj3Link: "See more",
+        contactTitle: "Contact",
+        contactName: "Your Name",
+        contactEmail: "Your Email",
+        contactMessage: "Your Message",
+        contactBtn: "Send",
+        footerText: "© 2025 Sebastián Escobar. All rights reserved."
+      },
+      es: {
+        title: "Mi Portafolio",
+        heroTitle: "Hola, soy <span class='text-blue-500'>Sebastián Escobar</span>",
+        heroSubtitle: "Ingeniero de Software | Desarrollador Web",
+        heroBtn: "Contáctame",
+        aboutTitle: "Sobre mí",
+        aboutText1: "Soy un desarrollador apasionado por crear experiencias web atractivas, eficientes y responsivas. Me especializo en HTML, CSS, JavaScript y frameworks modernos.",
+        aboutText2: "Actualmente busco proyectos como freelancer para ayudar a negocios a crecer con soluciones digitales personalizadas.",
+        skillsTitle: "Habilidades",
+        projectsTitle: "Proyectos",
+        proj1Desc: "Descripción breve del proyecto.",
+        proj1Link: "Ver más",
+        proj2Desc: "Descripción breve del proyecto.",
+        proj2Link: "Ver más",
+        proj3Desc: "Descripción breve del proyecto.",
+        proj3Link: "Ver más",
+        contactTitle: "Contacto",
+        contactName: "Tu nombre",
+        contactEmail: "Tu correo",
+        contactMessage: "Tu mensaje",
+        contactBtn: "Enviar",
+        footerText: "© 2025 Sebastián Escobar. Todos los derechos reservados."
+      }
+    };
+
+    let currentLang = localStorage.lang || 'en';
+    function setLanguage(lang) {
+      const t = texts[lang];
+      document.getElementById('title').innerHTML = t.title;
+      document.getElementById('hero-title').innerHTML = t.heroTitle;
+      document.getElementById('hero-subtitle').innerText = t.heroSubtitle;
+      document.getElementById('hero-btn').innerText = t.heroBtn;
+      document.getElementById('about-title').innerText = t.aboutTitle;
+      document.getElementById('about-text1').innerText = t.aboutText1;
+      document.getElementById('about-text2').innerText = t.aboutText2;
+      document.getElementById('skills-title').innerText = t.skillsTitle;
+      document.getElementById('projects-title').innerText = t.projectsTitle;
+      document.getElementById('proj1-desc').innerText = t.proj1Desc;
+      document.getElementById('proj1-link').innerText = t.proj1Link;
+      document.getElementById('proj2-desc').innerText = t.proj2Desc;
+      document.getElementById('proj2-link').innerText = t.proj2Link;
+      document.getElementById('proj3-desc').innerText = t.proj3Desc;
+      document.getElementById('proj3-link').innerText = t.proj3Link;
+      document.getElementById('contact-title').innerText = t.contactTitle;
+      document.getElementById('contact-name').placeholder = t.contactName;
+      document.getElementById('contact-email').placeholder = t.contactEmail;
+      document.getElementById('contact-message').placeholder = t.contactMessage;
+      document.getElementById('contact-btn').innerText = t.contactBtn;
+      document.getElementById('footer-text').innerText = t.footerText;
+      langBtn.innerText = lang.toUpperCase();
+      localStorage.lang = lang;
+      currentLang = lang;
+    }
+
+    langBtn.addEventListener('click', () => {
+      setLanguage(currentLang === 'en' ? 'es' : 'en');
+    });
+
+    // Init
+    setLanguage(currentLang);
+  </script>
+</body>
+</html>
